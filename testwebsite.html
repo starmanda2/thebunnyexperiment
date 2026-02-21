@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>TEST WEBSITE</title>
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: "Courier New", monospace;
+    }
+
+    .oculto {
+      color: white;
+      text-decoration: none;
+      cursor: pointer;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h1>HELLO "USER"</h1>
+
+  <p>Hello, this is a test of how to use a website lol</p>
+
+  <!-- 🎵 MÚSICA DE FONDO -->
+  <audio src="sounds/home.mp3" autoplay loop></audio>
+
+  <!-- AUDIO DE CLICK -->
+  <audio id="weird-route-jingle" src="sounds/weird-route-jingle.mp3"></audio>
+
+  <!-- IMAGEN -->
+  <img src="bunnypixels.jpg" alt="bunny pixels"
+       onclick="document.getElementById('weird-route-jingle').play()">
+
+  <p>IM A GASTER</p>
+
+  <p>
+    <a href="https://www.youtube.com/watch?v=rPq1jlFzZFA" class="oculto">
+      sure this not an arg *wink*
+    </a>
+  </p>
+
+</body>
+</html>
